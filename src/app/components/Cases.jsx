@@ -1,37 +1,4 @@
-const cases = [
-    {
-    id: 1,
-    periode: "Sept. 2025 – En poste",
-    entreprise: "Sogeti · Mission DGFIP",
-    titre: "Consultant Testeur Fonctionnel",
-    description: "Flux inter-applicatifs · Prelevement a la source",
-    couleur: "from-blue-950/80 to-gray-950/80",
-    bordure: "border-blue-800/30",
-    accent: "text-blue-400",
-    metrics: [
-      { valeur: "0", label: "Anomalie bloquante" },
-      { valeur: "-75%", label: "Preparation campagnes" },
-      { valeur: "-60%", label: "Erreurs donnees" },
-    ],
-    stack: ["SQL", "PgAdmin", "Jira", "Confluence"],
-  },
-  {
-    id: 2,
-    periode: "Avr. 2025 – Sept. 2025",
-    entreprise: "Sogeti · SogetiLabs",
-    titre: "Quality Analyst Automation",
-    description: "Plateforme de reconnaissance d'images · Faune maritime",
-    couleur: "from-emerald-950/80 to-gray-950/80",
-    bordure: "border-emerald-800/30",
-    accent: "text-emerald-400",
-    metrics: [
-      { valeur: "100%", label: "User Stories couvertes" },
-      { valeur: "-30%", label: "Temps d'execution" },
-      { valeur: "3", label: "Anomalies critiques" },
-    ],
-    stack: ["Playwright", "Squash", "Jira", "Azure"],
-  }
-]
+import { cases } from '@/app/data/content'
 
 export default function Cases() {
   return (

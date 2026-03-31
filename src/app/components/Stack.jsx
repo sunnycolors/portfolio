@@ -1,45 +1,4 @@
-const categories = [
-  {
-    titre: "Test & Automatisation",
-    icone: "🧪",
-    skills: ["Playwright", "Selenium", "GitHub Actions", "Squash", "X-Ray"],
-    couleur: "from-emerald-950/80 to-gray-950/80",
-    bordure: "border-emerald-800/30",
-    accent: "text-emerald-400",
-  },
-  {
-    titre: "API & Dev",
-    icone: "⚡",
-    skills: ["Postman", "Swagger", "Python", "JavaScript", "TypeScript"],
-    couleur: "from-amber-950/80 to-gray-950/80",
-    bordure: "border-amber-800/30",
-    accent: "text-amber-400",
-  },
-  {
-    titre: "Suivi & Gestion",
-    icone: "📋",
-    skills: ["Jira", "Confluence", "Venezia"],
-    couleur: "from-blue-950/80 to-gray-950/80",
-    bordure: "border-blue-800/30",
-    accent: "text-blue-400",
-  },
-  {
-    titre: "Base de donnees",
-    icone: "🗄️",
-    skills: ["SQL", "PgAdmin"],
-    couleur: "from-rose-950/80 to-gray-950/80",
-    bordure: "border-rose-800/30",
-    accent: "text-rose-400",
-  },
-  {
-    titre: "Design",
-    icone: "🎨",
-    skills: ["Figma", "FigJam", "Miro"],
-    couleur: "from-violet-950/80 to-gray-950/80",
-    bordure: "border-violet-800/30",
-    accent: "text-violet-400",
-  },
-]
+import { categories } from '@/app/data/content'
 
 export default function Stack() {
   return (

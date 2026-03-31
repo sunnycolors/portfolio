@@ -1,29 +1,4 @@
-const atouts = [
-  {
-    icone: "🎨",
-    titre: "Background UX",
-    description: "5 ans a concevoir des parcours utilisateurs. Je vois les bugs la ou un UX designer voit un friction point.",
-    couleur: "from-amber-950/80 to-gray-950/80",
-    bordure: "border-amber-800/30",
-    accent: "text-amber-400",
-  },
-  {
-    icone: "🔍",
-    titre: "Lecture produit",
-    description: "La ou un testeur voit une spec a valider, je vois un parcours a challenger. Je teste le produit, pas juste le ticket.",
-    couleur: "from-violet-950/80 to-gray-950/80",
-    bordure: "border-violet-800/30",
-    accent: "text-violet-400",
-  },
-  {
-    icone: "⚙️",
-    titre: "Automatisation",
-    description: "ISTQB CTAL-TAE, Playwright, GitHub Actions. J'automatise ce qui peut l'etre pour me concentrer sur ce qui compte.",
-    couleur: "from-blue-950/80 to-gray-950/80",
-    bordure: "border-blue-800/30",
-    accent: "text-blue-400",
-  },
-]
+import { atouts } from '@/app/data/content'
 
 export default function About() {
   return (
