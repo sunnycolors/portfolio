@@ -37,7 +37,7 @@ export const atouts = [
   {
     icone: "🎨",
     titre: "Background UX",
-    description: "5 ans a concevoir des parcours utilisateurs. Je vois les bugs la ou un UX designer voit un friction point.",
+    description: "5 ans à concevoir des parcours. Aujourd'hui je les attaque. Le même regard, mais côté destruction.",
     couleur: "from-amber-950/80 to-gray-950/80",
     bordure: "border-amber-800/30",
     accent: "text-amber-400",
@@ -45,7 +45,7 @@ export const atouts = [
   {
     icone: "🔍",
     titre: "Lecture produit",
-    description: "La ou un testeur voit une spec a valider, je vois un parcours a challenger. Je teste le produit, pas juste le ticket.",
+    description: "Je ne ferme pas un ticket quand le bouton fonctionne. Je le ferme quand l'utilisateur peut avancer.",
     couleur: "from-violet-950/80 to-gray-950/80",
     bordure: "border-violet-800/30",
     accent: "text-violet-400",
@@ -53,7 +53,7 @@ export const atouts = [
   {
     icone: "⚙️",
     titre: "Automatisation",
-    description: "ISTQB CTAL-TAE, Playwright, GitHub Actions. J'automatise ce qui peut l'etre pour me concentrer sur ce qui compte.",
+    description: "J'automatise la non-régression pour libérer du temps sur ce qui ne peut pas l'être — le jugement.",
     couleur: "from-blue-950/80 to-gray-950/80",
     bordure: "border-blue-800/30",
     accent: "text-blue-400",

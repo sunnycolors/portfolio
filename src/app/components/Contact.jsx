@@ -33,7 +33,7 @@ export default function Contact() {
     <section className="min-h-screen flex flex-col justify-center items-center px-6 py-24 max-w-4xl mx-auto">
       <h2 className="text-3xl font-bold mb-4 text-center">On se parle ?</h2>
       <p className="text-gray-400 text-center mb-16 max-w-md">
-        Ouvert aux opportunites QA en startup ou produit SaaS a Paris.
+        Startup, scale-up, produit SaaS à Paris — parlons-en.
       </p>
       <div className="flex flex-col gap-4 w-full max-w-lg">
         {liens.map((l, i) => (

@@ -3,7 +3,7 @@ import { atouts } from '@/app/data/content'
 export default function About() {
   return (
     <section className="min-h-screen flex flex-col justify-center px-6 py-24 max-w-4xl mx-auto">
-      <h2 className="text-3xl font-bold mb-4 text-center">Pourquoi je suis different</h2>
+      <h2 className="text-3xl font-bold mb-4 text-center">Ce que 5 ans de design m&apos;ont appris à tester</h2>
       <p className="text-gray-400 text-center mb-16 max-w-lg mx-auto">
         5 ans de background UX reconverti QA — j&apos;apporte une lecture produit que les testeurs purs n&apos;ont pas.
       </p>

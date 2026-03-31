@@ -31,7 +31,7 @@ export default function Hero() {
 
         {/* Sous titre */}
         <p className="text-lg md:text-xl text-gray-400 max-w-xl mb-3 leading-relaxed">
-          QA Engineer avec un oeil UX — je teste les parcours, pas juste les specs.
+          Je ne teste pas des specs. Je teste des produits.
         </p>
 
         {/* Tag */}
